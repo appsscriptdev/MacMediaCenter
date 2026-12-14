@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="resources/AppIcon.png" width="112" alt="Mac Media Center Icon" />
+</p>
+
 # Mac Media Center (v1.0.0)
 
 A standalone, zero-backend native macOS media center written in C++20 and Objective-C++17 with Metal rendering and Apple Silicon VideoToolbox hardware decoding.

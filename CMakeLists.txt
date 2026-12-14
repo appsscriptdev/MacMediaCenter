@@ -114,7 +114,13 @@ configure_file(
     @ONLY
 )
 
-add_executable(MacMediaCenter MACOSX_BUNDLE ${MMC_APP_SOURCES})
+set(MMC_APP_ICON "${CMAKE_CURRENT_SOURCE_DIR}/resources/AppIcon.icns")
+set_source_files_properties(
+    "${MMC_APP_ICON}"
+    PROPERTIES MACOSX_PACKAGE_LOCATION "Resources"
+)
+
+add_executable(MacMediaCenter MACOSX_BUNDLE ${MMC_APP_SOURCES} "${MMC_APP_ICON}")
 set_target_properties(MacMediaCenter PROPERTIES
     MACOSX_BUNDLE_INFO_PLIST "${CMAKE_CURRENT_BINARY_DIR}/Info.plist"
 )

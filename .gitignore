@@ -1,0 +1,13 @@
+build/
+.DS_Store
+*.db
+*.db-wal
+*.db-shm
+vault.enc
+client_secret*.json
+.vscode/
+.idea/
+*.xcuserstate
+*.o
+*.a
+*.app/
